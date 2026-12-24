@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Timetable Studio</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="layout">
+<aside>
+<div class="brand"><div class="logo">T</div><div>Timetable <strong>Studio</strong><small>Academic scheduling</small></div></div>
+<nav><button class="nav active" data-tab="overview">Overview</button><button class="nav" data-tab="teachers">Teachers</button><button class="nav" data-tab="rooms">Rooms & labs</button><button class="nav" data-tab="sections">Sections</button><button class="nav" data-tab="subjects">Subjects</button><button class="nav" data-tab="availability">Availability</button><button class="nav" data-tab="timetable">Timetable</button></nav>
+<div class="side-note"><span class="dot"></span> C scheduling engine<br><small>DSA · Backtracking</small></div>
+</aside>
+<main>
+<header><div><p class="eyebrow">ACADEMIC PLANNER</p><h1 id="heading">Overview</h1></div><button id="generate" class="primary">Generate timetable <span>→</span></button></header>
+<div id="status" role="status"></div>
+<section id="content"></section>
+<footer>Automated Timetable Generation System · DSA Micro Project</footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body></html>
